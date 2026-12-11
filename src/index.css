@@ -1,1 +1,27 @@
 @import "tailwindcss";
+
+@theme {
+  --font-display: "Space Grotesk", "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+  background: #080808;
+}
+
+.ranked-hero-glow {
+  background:
+    radial-gradient(60% 60% at 80% 0%, rgba(225, 29, 72, 0.14), transparent 70%),
+    radial-gradient(50% 50% at 0% 100%, rgba(225, 29, 72, 0.06), transparent 70%);
+}
+
+.ranked-card-surface {
+  background: #111114;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  transition: border-color 150ms ease, transform 150ms ease;
+}
+
+.ranked-card-surface:hover {
+  border-color: rgba(225, 29, 72, 0.5);
+}
